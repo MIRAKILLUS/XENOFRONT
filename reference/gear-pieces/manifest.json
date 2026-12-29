@@ -1,0 +1,303 @@
+{
+  "game": "XENOFRONT",
+  "version": "gear-pieces-v1",
+  "tier_shown": "T3 refined (icon-representative); evolve T1 scavenged -> T5 apex by construction, never recolor only",
+  "laws": [
+    "ears always free, no helmets",
+    "ankle rings/greaves only, talons free, no boots",
+    "rarity = frame/glow only, never palette",
+    "one body, no duplicate/afterimage gear",
+    "Executioner straight blades only",
+    "Hivewright mechanical drones only",
+    "Venomcourt vials only",
+    "Overcharge coils vs Stormcell cylinders never swapped",
+    "Bloodmoon halo T5 only"
+  ],
+  "sets": [
+    {
+      "set": "bulwark",
+      "family": "titan-alloy",
+      "material": "riveted gunmetal + rust-orange plate, tower pauldrons, fortress geometry",
+      "motif": "crenellated battlements, shield-crest emblem, cyan trim",
+      "slots": [
+        "weapon",
+        "off-hand",
+        "head",
+        "chest",
+        "gloves",
+        "belt",
+        "legs",
+        "ankle-rings"
+      ],
+      "piece_sheet": "gear-piece-references/bulwark-pieces.jpg",
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/gear-pieces/bulwark-pieces.jpg",
+      "full_set_sheet_raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/sets/bulwark.jpg"
+    },
+    {
+      "set": "siegebreaker",
+      "family": "titan-alloy",
+      "material": "riveted gunmetal + rust-orange plate, tower pauldrons, fortress geometry",
+      "motif": "ram-fist gauntlets, magma cracks, forward spikes, no shield",
+      "slots": [
+        "weapon",
+        "off-hand",
+        "head",
+        "chest",
+        "gloves",
+        "belt",
+        "legs",
+        "ankle-rings"
+      ],
+      "piece_sheet": "gear-piece-references/siegebreaker-pieces.jpg",
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/gear-pieces/siegebreaker-pieces.jpg",
+      "full_set_sheet_raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/sets/siegebreaker.jpg"
+    },
+    {
+      "set": "aegisforge",
+      "family": "titan-alloy",
+      "material": "riveted gunmetal + rust-orange plate, tower pauldrons, fortress geometry",
+      "motif": "anvil emblem, cyan chest core, hammer motif, no battlements",
+      "slots": [
+        "weapon",
+        "off-hand",
+        "head",
+        "chest",
+        "gloves",
+        "belt",
+        "legs",
+        "ankle-rings"
+      ],
+      "piece_sheet": "gear-piece-references/aegisforge-pieces.jpg",
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/gear-pieces/aegisforge-pieces.jpg",
+      "full_set_sheet_raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/sets/aegisforge.jpg"
+    },
+    {
+      "set": "ghoststep",
+      "family": "bio-weave",
+      "material": "leaf/chitin plates, woven fiber, bioluminescent veins, ribbons",
+      "motif": "pale translucent leaf plates, trailing ribbons, solid body",
+      "slots": [
+        "weapon",
+        "off-hand",
+        "head",
+        "chest",
+        "gloves",
+        "belt",
+        "legs",
+        "ankle-rings"
+      ],
+      "piece_sheet": "gear-piece-references/ghoststep-pieces.jpg",
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/gear-pieces/ghoststep-pieces.jpg",
+      "full_set_sheet_raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/sets/ghoststep.jpg"
+    },
+    {
+      "set": "venomcourt",
+      "family": "bio-weave",
+      "material": "leaf/chitin plates, woven fiber, bioluminescent veins, ribbons",
+      "motif": "thorn crown, green venom vials (only set with vials), dripping thorn plates",
+      "slots": [
+        "weapon",
+        "off-hand",
+        "head",
+        "chest",
+        "gloves",
+        "belt",
+        "legs",
+        "ankle-rings"
+      ],
+      "piece_sheet": "gear-piece-references/venomcourt-pieces.jpg",
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/gear-pieces/venomcourt-pieces.jpg",
+      "full_set_sheet_raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/sets/venomcourt.jpg"
+    },
+    {
+      "set": "thornveil",
+      "family": "bio-weave",
+      "material": "leaf/chitin plates, woven fiber, bioluminescent veins, ribbons",
+      "motif": "deep hood, thorn veil mantle, teal droplets, no vials no crown",
+      "slots": [
+        "weapon",
+        "off-hand",
+        "head",
+        "chest",
+        "gloves",
+        "belt",
+        "legs",
+        "ankle-rings"
+      ],
+      "piece_sheet": "gear-piece-references/thornveil-pieces.jpg",
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/gear-pieces/thornveil-pieces.jpg",
+      "full_set_sheet_raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/sets/thornveil.jpg"
+    },
+    {
+      "set": "overcharge",
+      "family": "phase-shield",
+      "material": "ceramic white-silver, floating hex panels, cyan circuits",
+      "motif": "copper coil toroids, arc emissive, orbiting hex panels",
+      "slots": [
+        "weapon",
+        "off-hand",
+        "head",
+        "chest",
+        "gloves",
+        "belt",
+        "legs",
+        "ankle-rings"
+      ],
+      "piece_sheet": "gear-piece-references/overcharge-pieces.jpg",
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/gear-pieces/overcharge-pieces.jpg",
+      "full_set_sheet_raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/sets/overcharge.jpg"
+    },
+    {
+      "set": "mirrorcoat",
+      "family": "phase-shield",
+      "material": "ceramic white-silver, floating hex panels, cyan circuits",
+      "motif": "mirror chrome, angled reflector fins, no coils no batteries",
+      "slots": [
+        "weapon",
+        "off-hand",
+        "head",
+        "chest",
+        "gloves",
+        "belt",
+        "legs",
+        "ankle-rings"
+      ],
+      "piece_sheet": "gear-piece-references/mirrorcoat-pieces.jpg",
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/gear-pieces/mirrorcoat-pieces.jpg",
+      "full_set_sheet_raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/sets/mirrorcoat.jpg"
+    },
+    {
+      "set": "stormcell",
+      "family": "phase-shield",
+      "material": "ceramic white-silver, floating hex panels, cyan circuits",
+      "motif": "glowing cylindrical battery cells, chest cell window, chain lightning",
+      "slots": [
+        "weapon",
+        "off-hand",
+        "head",
+        "chest",
+        "gloves",
+        "belt",
+        "legs",
+        "ankle-rings"
+      ],
+      "piece_sheet": "gear-piece-references/stormcell-pieces.jpg",
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/gear-pieces/stormcell-pieces.jpg",
+      "full_set_sheet_raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/sets/stormcell.jpg"
+    },
+    {
+      "set": "executioner",
+      "family": "voidweave",
+      "material": "violet-black, bone + void crystal, blade fins",
+      "motif": "straight guillotine blade-frames, red crystals, hood, no curved scythes",
+      "slots": [
+        "weapon",
+        "off-hand",
+        "head",
+        "chest",
+        "gloves",
+        "belt",
+        "legs",
+        "ankle-rings"
+      ],
+      "piece_sheet": "gear-piece-references/executioner-pieces.jpg",
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/gear-pieces/executioner-pieces.jpg",
+      "full_set_sheet_raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/sets/executioner.jpg"
+    },
+    {
+      "set": "bloodmoon",
+      "family": "voidweave",
+      "material": "violet-black, bone + void crystal, blade fins",
+      "motif": "crescent pauldrons, fang motif, red tattered mantle, halo T5 only",
+      "slots": [
+        "weapon",
+        "off-hand",
+        "head",
+        "chest",
+        "gloves",
+        "belt",
+        "legs",
+        "ankle-rings"
+      ],
+      "piece_sheet": "gear-piece-references/bloodmoon-pieces.jpg",
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/gear-pieces/bloodmoon-pieces.jpg",
+      "full_set_sheet_raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/sets/bloodmoon.jpg"
+    },
+    {
+      "set": "gravepact",
+      "family": "voidweave",
+      "material": "violet-black, bone + void crystal, blade fins",
+      "motif": "tombstone backplate, skull pauldrons, chains, purple crystal",
+      "slots": [
+        "weapon",
+        "off-hand",
+        "head",
+        "chest",
+        "gloves",
+        "belt",
+        "legs",
+        "ankle-rings"
+      ],
+      "piece_sheet": "gear-piece-references/gravepact-pieces.jpg",
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/gear-pieces/gravepact-pieces.jpg",
+      "full_set_sheet_raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/sets/gravepact.jpg"
+    },
+    {
+      "set": "pride-protocol",
+      "family": "swarmtech",
+      "material": "asymmetric welded scrap, orange, antennae, drone companions",
+      "motif": "boxy turret pods, twin barrels, targeting visor, escort drones",
+      "slots": [
+        "weapon",
+        "off-hand",
+        "head",
+        "chest",
+        "gloves",
+        "belt",
+        "legs",
+        "ankle-rings"
+      ],
+      "piece_sheet": "gear-piece-references/pride-protocol-pieces.jpg",
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/gear-pieces/pride-protocol-pieces.jpg",
+      "full_set_sheet_raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/sets/pride-protocol.jpg"
+    },
+    {
+      "set": "hivewright",
+      "family": "swarmtech",
+      "material": "asymmetric welded scrap, orange, antennae, drone companions",
+      "motif": "hex plates, amber back-hive, mechanical hex drones, no organic bees",
+      "slots": [
+        "weapon",
+        "off-hand",
+        "head",
+        "chest",
+        "gloves",
+        "belt",
+        "legs",
+        "ankle-rings"
+      ],
+      "piece_sheet": "gear-piece-references/hivewright-pieces.jpg",
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/gear-pieces/hivewright-pieces.jpg",
+      "full_set_sheet_raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/sets/hivewright.jpg"
+    },
+    {
+      "set": "scrapcourt",
+      "family": "swarmtech",
+      "material": "asymmetric welded scrap, orange, antennae, drone companions",
+      "motif": "scrap crown, orange cape, orb court drones cyan cores, no staff motif",
+      "slots": [
+        "weapon",
+        "off-hand",
+        "head",
+        "chest",
+        "gloves",
+        "belt",
+        "legs",
+        "ankle-rings"
+      ],
+      "piece_sheet": "gear-piece-references/scrapcourt-pieces.jpg",
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/gear-pieces/scrapcourt-pieces.jpg",
+      "full_set_sheet_raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/sets/scrapcourt.jpg"
+    }
+  ]
+}
