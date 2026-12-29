@@ -1,0 +1,64 @@
+{
+ "frame": "ui-png/hud/hud-assembly-frame.png",
+ "size": [
+  2048,
+  512
+ ],
+ "holes_left_to_right": [
+  {
+   "x": 134,
+   "y": 155,
+   "w": 217,
+   "h": 211
+  },
+  {
+   "x": 469,
+   "y": 203,
+   "w": 112,
+   "h": 111
+  },
+  {
+   "x": 636,
+   "y": 203,
+   "w": 112,
+   "h": 110
+  },
+  {
+   "x": 802,
+   "y": 203,
+   "w": 111,
+   "h": 110
+  },
+  {
+   "x": 967,
+   "y": 203,
+   "w": 113,
+   "h": 111
+  },
+  {
+   "x": 1134,
+   "y": 203,
+   "w": 112,
+   "h": 110
+  },
+  {
+   "x": 1300,
+   "y": 203,
+   "w": 112,
+   "h": 111
+  },
+  {
+   "x": 1467,
+   "y": 203,
+   "w": 112,
+   "h": 111
+  },
+  {
+   "x": 1697,
+   "y": 155,
+   "w": 217,
+   "h": 211
+  }
+ ],
+ "note": "hole0=health orb, holes1-7=skill slots LMB RMB Q E R dash stim, hole8=energy orb; liquid/icon layers render behind frame, frame alpha holes reveal them"
+}
