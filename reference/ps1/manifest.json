@@ -1,0 +1,207 @@
+{
+ "weapons": [
+  {
+   "file": "arc-staff-ps1-turnaround.jpg",
+   "bytes": 112587,
+   "raw": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/ps1/weapons/arc-staff-ps1-turnaround.jpg"
+  },
+  {
+   "file": "bat-maul-ps1-turnaround.jpg",
+   "bytes": 148425,
+   "raw": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/ps1/weapons/bat-maul-ps1-turnaround.jpg"
+  },
+  {
+   "file": "claws-ps1-turnaround.jpg",
+   "bytes": 281125,
+   "raw": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/ps1/weapons/claws-ps1-turnaround.jpg"
+  },
+  {
+   "file": "pulse-carbine-ps1-turnaround.jpg",
+   "bytes": 190612,
+   "raw": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/ps1/weapons/pulse-carbine-ps1-turnaround.jpg"
+  },
+  {
+   "file": "scattergun-ps1-turnaround.jpg",
+   "bytes": 153546,
+   "raw": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/ps1/weapons/scattergun-ps1-turnaround.jpg"
+  },
+  {
+   "file": "scrap-spear-ps1-turnaround.jpg",
+   "bytes": 79834,
+   "raw": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/ps1/weapons/scrap-spear-ps1-turnaround.jpg"
+  },
+  {
+   "file": "spore-bow-ps1-turnaround.jpg",
+   "bytes": 101680,
+   "raw": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/ps1/weapons/spore-bow-ps1-turnaround.jpg"
+  },
+  {
+   "file": "twin-fangs-ps1-turnaround.jpg",
+   "bytes": 223133,
+   "raw": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/ps1/weapons/twin-fangs-ps1-turnaround.jpg"
+  }
+ ],
+ "offhands": [
+  {
+   "file": "bio-sac-ps1-turnaround.jpg",
+   "bytes": 268426,
+   "raw": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/ps1/offhands/bio-sac-ps1-turnaround.jpg"
+  },
+  {
+   "file": "capacitor-ps1-turnaround.jpg",
+   "bytes": 212924,
+   "raw": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/ps1/offhands/capacitor-ps1-turnaround.jpg"
+  },
+  {
+   "file": "drill-ps1-turnaround.jpg",
+   "bytes": 203738,
+   "raw": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/ps1/offhands/drill-ps1-turnaround.jpg"
+  },
+  {
+   "file": "holo-shield-ps1-turnaround.jpg",
+   "bytes": 222394,
+   "raw": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/ps1/offhands/holo-shield-ps1-turnaround.jpg"
+  },
+  {
+   "file": "phase-orb-ps1-turnaround.jpg",
+   "bytes": 240783,
+   "raw": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/ps1/offhands/phase-orb-ps1-turnaround.jpg"
+  }
+ ],
+ "sets": [
+  {
+   "file": "aegisforge-ps1-turnaround.jpg",
+   "bytes": 687075,
+   "raw": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/ps1/sets/aegisforge-ps1-turnaround.jpg"
+  },
+  {
+   "file": "bloodmoon-ps1-turnaround.jpg",
+   "bytes": 304864,
+   "raw": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/ps1/sets/bloodmoon-ps1-turnaround.jpg"
+  },
+  {
+   "file": "bulwark-ps1-turnaround.jpg",
+   "bytes": 618651,
+   "raw": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/ps1/sets/bulwark-ps1-turnaround.jpg"
+  },
+  {
+   "file": "executioner-ps1-turnaround.jpg",
+   "bytes": 290184,
+   "raw": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/ps1/sets/executioner-ps1-turnaround.jpg"
+  },
+  {
+   "file": "ghoststep-ps1-turnaround.jpg",
+   "bytes": 522107,
+   "raw": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/ps1/sets/ghoststep-ps1-turnaround.jpg"
+  },
+  {
+   "file": "gravepact-ps1-turnaround.jpg",
+   "bytes": 310065,
+   "raw": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/ps1/sets/gravepact-ps1-turnaround.jpg"
+  },
+  {
+   "file": "hivewright-ps1-turnaround.jpg",
+   "bytes": 330170,
+   "raw": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/ps1/sets/hivewright-ps1-turnaround.jpg"
+  },
+  {
+   "file": "mirrorcoat-ps1-turnaround.jpg",
+   "bytes": 452257,
+   "raw": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/ps1/sets/mirrorcoat-ps1-turnaround.jpg"
+  },
+  {
+   "file": "overcharge-ps1-turnaround.jpg",
+   "bytes": 502170,
+   "raw": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/ps1/sets/overcharge-ps1-turnaround.jpg"
+  },
+  {
+   "file": "pride-protocol-ps1-turnaround.jpg",
+   "bytes": 297264,
+   "raw": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/ps1/sets/pride-protocol-ps1-turnaround.jpg"
+  },
+  {
+   "file": "scrapcourt-ps1-turnaround.jpg",
+   "bytes": 313033,
+   "raw": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/ps1/sets/scrapcourt-ps1-turnaround.jpg"
+  },
+  {
+   "file": "siegebreaker-ps1-turnaround.jpg",
+   "bytes": 550247,
+   "raw": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/ps1/sets/siegebreaker-ps1-turnaround.jpg"
+  },
+  {
+   "file": "stormcell-ps1-turnaround.jpg",
+   "bytes": 296939,
+   "raw": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/ps1/sets/stormcell-ps1-turnaround.jpg"
+  },
+  {
+   "file": "thornveil-ps1-turnaround.jpg",
+   "bytes": 497024,
+   "raw": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/ps1/sets/thornveil-ps1-turnaround.jpg"
+  },
+  {
+   "file": "venomcourt-ps1-turnaround.jpg",
+   "bytes": 468600,
+   "raw": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/ps1/sets/venomcourt-ps1-turnaround.jpg"
+  }
+ ],
+ "modular": [
+  {
+   "file": "ears-ps1-sheet.jpg",
+   "bytes": 515914,
+   "raw": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/ps1/modular/ears-ps1-sheet.jpg"
+  },
+  {
+   "file": "eyes-ps1-sheet.jpg",
+   "bytes": 816978,
+   "raw": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/ps1/modular/eyes-ps1-sheet.jpg"
+  },
+  {
+   "file": "tails-ps1-sheet.jpg",
+   "bytes": 646328,
+   "raw": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/ps1/modular/tails-ps1-sheet.jpg"
+  }
+ ],
+ "poses": [
+  {
+   "file": "arc-staff-ps1-poses.jpg",
+   "bytes": 282758,
+   "raw": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/ps1/poses/arc-staff-ps1-poses.jpg"
+  },
+  {
+   "file": "bat-maul-ps1-poses.jpg",
+   "bytes": 309716,
+   "raw": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/ps1/poses/bat-maul-ps1-poses.jpg"
+  },
+  {
+   "file": "claws-ps1-poses.jpg",
+   "bytes": 365502,
+   "raw": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/ps1/poses/claws-ps1-poses.jpg"
+  },
+  {
+   "file": "pulse-carbine-ps1-poses.jpg",
+   "bytes": 298434,
+   "raw": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/ps1/poses/pulse-carbine-ps1-poses.jpg"
+  },
+  {
+   "file": "scattergun-ps1-poses.jpg",
+   "bytes": 278544,
+   "raw": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/ps1/poses/scattergun-ps1-poses.jpg"
+  },
+  {
+   "file": "scrap-spear-ps1-poses.jpg",
+   "bytes": 287774,
+   "raw": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/ps1/poses/scrap-spear-ps1-poses.jpg"
+  },
+  {
+   "file": "spore-bow-ps1-poses.jpg",
+   "bytes": 314580,
+   "raw": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/ps1/poses/spore-bow-ps1-poses.jpg"
+  },
+  {
+   "file": "twin-fangs-ps1-poses.jpg",
+   "bytes": 315727,
+   "raw": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/ps1/poses/twin-fangs-ps1-poses.jpg"
+  }
+ ]
+}

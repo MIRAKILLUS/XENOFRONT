@@ -1,0 +1,102 @@
+{
+  "biome": "Ashen Timberlands",
+  "slug": "ashen-timberlands",
+  "tier": "contest",
+  "files": [
+    {
+      "file": "README.md",
+      "bytes": 3576,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/ashen-timberlands/README.md"
+    },
+    {
+      "file": "contact-sheet-3x3.jpg",
+      "bytes": 1929934,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/ashen-timberlands/contact-sheet-3x3.jpg",
+      "dimensions": [
+        2880,
+        2880
+      ]
+    },
+    {
+      "file": "r1c1-ash-field.jpg",
+      "bytes": 217206,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/ashen-timberlands/r1c1-ash-field.jpg",
+      "dimensions": [
+        960,
+        960
+      ]
+    },
+    {
+      "file": "r1c2-landing.jpg",
+      "bytes": 202537,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/ashen-timberlands/r1c2-landing.jpg",
+      "dimensions": [
+        960,
+        960
+      ]
+    },
+    {
+      "file": "r1c3-burnt-grove.jpg",
+      "bytes": 221202,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/ashen-timberlands/r1c3-burnt-grove.jpg",
+      "dimensions": [
+        960,
+        960
+      ]
+    },
+    {
+      "file": "r2c1-thorn-wall-maze.jpg",
+      "bytes": 246972,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/ashen-timberlands/r2c1-thorn-wall-maze.jpg",
+      "dimensions": [
+        960,
+        960
+      ]
+    },
+    {
+      "file": "r2c2-ember-hollow.jpg",
+      "bytes": 230136,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/ashen-timberlands/r2c2-ember-hollow.jpg",
+      "dimensions": [
+        960,
+        960
+      ]
+    },
+    {
+      "file": "r2c3-vault-nook.jpg",
+      "bytes": 224174,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/ashen-timberlands/r2c3-vault-nook.jpg",
+      "dimensions": [
+        960,
+        960
+      ]
+    },
+    {
+      "file": "r3c1-guardian-approach.jpg",
+      "bytes": 233056,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/ashen-timberlands/r3c1-guardian-approach.jpg",
+      "dimensions": [
+        960,
+        960
+      ]
+    },
+    {
+      "file": "r3c2-core.jpg",
+      "bytes": 233116,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/ashen-timberlands/r3c2-core.jpg",
+      "dimensions": [
+        960,
+        960
+      ]
+    },
+    {
+      "file": "r3c3-elite-arena.jpg",
+      "bytes": 221663,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/ashen-timberlands/r3c3-elite-arena.jpg",
+      "dimensions": [
+        960,
+        960
+      ]
+    }
+  ]
+}

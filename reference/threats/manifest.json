@@ -1,0 +1,131 @@
+{
+  "pack": "xenofront-threats-v1",
+  "sheets": [
+    {
+      "file": "commons-ashen-timberlands.jpg",
+      "bytes": 288397,
+      "width": 2048,
+      "height": 1152,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/threats/commons-ashen-timberlands.jpg"
+    },
+    {
+      "file": "commons-glow-moss.jpg",
+      "bytes": 349519,
+      "width": 2320,
+      "height": 1088,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/threats/commons-glow-moss.jpg"
+    },
+    {
+      "file": "commons-reactor-ruins.jpg",
+      "bytes": 367709,
+      "width": 2320,
+      "height": 1088,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/threats/commons-reactor-ruins.jpg"
+    },
+    {
+      "file": "commons-scrap-flats.jpg",
+      "bytes": 430305,
+      "width": 2288,
+      "height": 1088,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/threats/commons-scrap-flats.jpg"
+    },
+    {
+      "file": "commons-sludge-basins.jpg",
+      "bytes": 493246,
+      "width": 1792,
+      "height": 1344,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/threats/commons-sludge-basins.jpg"
+    },
+    {
+      "file": "commons-sporewood.jpg",
+      "bytes": 253553,
+      "width": 2288,
+      "height": 1088,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/threats/commons-sporewood.jpg"
+    },
+    {
+      "file": "elite-abbess-undercap.jpg",
+      "bytes": 344132,
+      "width": 2288,
+      "height": 1088,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/threats/elite-abbess-undercap.jpg"
+    },
+    {
+      "file": "elite-brood-cantor-prime.jpg",
+      "bytes": 277406,
+      "width": 2288,
+      "height": 1088,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/threats/elite-brood-cantor-prime.jpg"
+    },
+    {
+      "file": "elite-riveted-confessor.jpg",
+      "bytes": 377004,
+      "width": 2288,
+      "height": 1088,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/threats/elite-riveted-confessor.jpg"
+    },
+    {
+      "file": "elite-saint-of-the-breach.jpg",
+      "bytes": 399919,
+      "width": 2320,
+      "height": 1088,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/threats/elite-saint-of-the-breach.jpg"
+    },
+    {
+      "file": "elite-sulfur-abbot.jpg",
+      "bytes": 479499,
+      "width": 2288,
+      "height": 1088,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/threats/elite-sulfur-abbot.jpg"
+    },
+    {
+      "file": "elite-widow-of-cinders.jpg",
+      "bytes": 240063,
+      "width": 2288,
+      "height": 1088,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/threats/elite-widow-of-cinders.jpg"
+    },
+    {
+      "file": "guardian-breach-mother.jpg",
+      "bytes": 345124,
+      "width": 2320,
+      "height": 1088,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/threats/guardian-breach-mother.jpg"
+    },
+    {
+      "file": "guardian-chitin-matriarch.jpg",
+      "bytes": 324780,
+      "width": 2288,
+      "height": 1088,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/threats/guardian-chitin-matriarch.jpg"
+    },
+    {
+      "file": "guardian-drowned-cartilage.jpg",
+      "bytes": 371033,
+      "width": 2288,
+      "height": 1088,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/threats/guardian-drowned-cartilage.jpg"
+    },
+    {
+      "file": "guardian-ember-hollow.jpg",
+      "bytes": 284598,
+      "width": 2288,
+      "height": 1088,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/threats/guardian-ember-hollow.jpg"
+    },
+    {
+      "file": "guardian-mother-of-wrecks.jpg",
+      "bytes": 424761,
+      "width": 2288,
+      "height": 1088,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/threats/guardian-mother-of-wrecks.jpg"
+    },
+    {
+      "file": "guardian-pale-choir.jpg",
+      "bytes": 391794,
+      "width": 2320,
+      "height": 1088,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/threats/guardian-pale-choir.jpg"
+    }
+  ]
+}

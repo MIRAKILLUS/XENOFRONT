@@ -1,0 +1,21 @@
+{
+  "biome": "acidic-sludge-basins",
+  "grid": [
+    [
+      "r1c1-crystal-field.jpg",
+      "r1c2-landing.jpg",
+      "r1c3-pod-nursery.jpg"
+    ],
+    [
+      "r2c1-basin-steps.jpg",
+      "r2c2-sludge-crossroads.jpg",
+      "r2c3-skull-vault-nook.jpg"
+    ],
+    [
+      "r3c1-guardian-approach.jpg",
+      "r3c2-ribcage-core.jpg",
+      "r3c3-elite-arena.jpg"
+    ]
+  ],
+  "contact_sheet": "contact-sheet-3x3.jpg"
+}

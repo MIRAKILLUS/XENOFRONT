@@ -1,0 +1,27 @@
+{
+  "biome": "Resonance Crystal Chasm",
+  "boss": "Boss 2 Volt-Leviathan",
+  "palette": {
+    "ground": "#2A1E4A",
+    "accent": "#6FE8FF"
+  },
+  "grid": [
+    [
+      "r1c1-crystal-shard-field.jpg",
+      "r1c2-landing.jpg",
+      "r1c3-resonance-grove.jpg"
+    ],
+    [
+      "r2c1-chasm-bridge-maze.jpg",
+      "r2c2-resonance-crossroads.jpg",
+      "r2c3-crystal-vault-nook.jpg"
+    ],
+    [
+      "r3c1-leviathan-approach.jpg",
+      "r3c2-core.jpg",
+      "r3c3-elite-arena.jpg"
+    ]
+  ],
+  "contact_sheet": "contact-sheet-3x3.jpg",
+  "raw_base": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/resonance-crystal-chasm/"
+}

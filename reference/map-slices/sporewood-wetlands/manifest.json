@@ -1,0 +1,94 @@
+{
+  "biome": "Sporewood Wetlands",
+  "boss": "Boss 1: Chitin Matriarch",
+  "spec": "BIOME-ENVIRONMENT-REWORK.md \u00a73.4",
+  "grid": [
+    [
+      "Shallow Channels",
+      "Landing",
+      "Spore-Cap Grove"
+    ],
+    [
+      "Curtain Forest",
+      "Acid-Pool Crossroads",
+      "Sunken Cache Nook"
+    ],
+    [
+      "Matriarch Approach",
+      "Hive-Mound Core",
+      "Elite Brood Arena"
+    ]
+  ],
+  "files": [
+    {
+      "file": "r1c1-shallow-channels.jpg",
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sporewood-wetlands/r1c1-shallow-channels.jpg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 270614
+    },
+    {
+      "file": "r1c2-landing.jpg",
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sporewood-wetlands/r1c2-landing.jpg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 269775
+    },
+    {
+      "file": "r1c3-spore-cap-grove.jpg",
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sporewood-wetlands/r1c3-spore-cap-grove.jpg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 266037
+    },
+    {
+      "file": "r2c1-curtain-forest.jpg",
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sporewood-wetlands/r2c1-curtain-forest.jpg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 275437
+    },
+    {
+      "file": "r2c2-acid-pool-crossroads.jpg",
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sporewood-wetlands/r2c2-acid-pool-crossroads.jpg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 303311
+    },
+    {
+      "file": "r2c3-sunken-cache-nook.jpg",
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sporewood-wetlands/r2c3-sunken-cache-nook.jpg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 276436
+    },
+    {
+      "file": "r3c1-matriarch-approach.jpg",
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sporewood-wetlands/r3c1-matriarch-approach.jpg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 299307
+    },
+    {
+      "file": "r3c2-hive-mound-core.jpg",
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sporewood-wetlands/r3c2-hive-mound-core.jpg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 272318
+    },
+    {
+      "file": "r3c3-elite-brood-arena.jpg",
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sporewood-wetlands/r3c3-elite-brood-arena.jpg",
+      "width": 1024,
+      "height": 1024,
+      "bytes": 278491
+    },
+    {
+      "file": "contact-sheet-3x3.jpg",
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sporewood-wetlands/contact-sheet-3x3.jpg",
+      "width": 1536,
+      "height": 1536,
+      "bytes": 722266
+    }
+  ]
+}

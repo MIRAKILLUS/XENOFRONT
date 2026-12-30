@@ -1,0 +1,115 @@
+{
+  "biome": "Bioluminescent Canopy",
+  "status": "silhouette biome (BIOME-ENVIRONMENT-REWORK.md \u00a74.7) \u2014 full 9-slice map reference; may ship if time",
+  "grid": "3x3",
+  "slices": [
+    {
+      "file": "r1c1-seedling-nursery.jpg",
+      "role": "Seedling Nursery",
+      "row": 1,
+      "col": 1,
+      "bytes": 187205,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/bioluminescent-canopy/r1c1-seedling-nursery.jpg"
+    },
+    {
+      "file": "r1c2-landing.jpg",
+      "role": "Landing",
+      "row": 1,
+      "col": 2,
+      "bytes": 164497,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/bioluminescent-canopy/r1c2-landing.jpg"
+    },
+    {
+      "file": "r1c3-pollen-drift.jpg",
+      "role": "Pollen Drift",
+      "row": 1,
+      "col": 3,
+      "bytes": 194008,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/bioluminescent-canopy/r1c3-pollen-drift.jpg"
+    },
+    {
+      "file": "r2c1-vine-bridge-maze.jpg",
+      "role": "Vine-Bridge Maze",
+      "row": 2,
+      "col": 1,
+      "bytes": 184693,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/bioluminescent-canopy/r2c1-vine-bridge-maze.jpg"
+    },
+    {
+      "file": "r2c2-canopy-crossroads.jpg",
+      "role": "Canopy Crossroads",
+      "row": 2,
+      "col": 2,
+      "bytes": 197082,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/bioluminescent-canopy/r2c2-canopy-crossroads.jpg"
+    },
+    {
+      "file": "r2c3-seed-pod-cache-nook.jpg",
+      "role": "Seed-Pod Cache Nook",
+      "row": 2,
+      "col": 3,
+      "bytes": 186525,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/bioluminescent-canopy/r2c3-seed-pod-cache-nook.jpg"
+    },
+    {
+      "file": "r3c1-guardian-bough.jpg",
+      "role": "Guardian Bough",
+      "row": 3,
+      "col": 1,
+      "bytes": 188142,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/bioluminescent-canopy/r3c1-guardian-bough.jpg"
+    },
+    {
+      "file": "r3c2-heartwood-core.jpg",
+      "role": "Heartwood Core",
+      "row": 3,
+      "col": 2,
+      "bytes": 185315,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/bioluminescent-canopy/r3c2-heartwood-core.jpg"
+    },
+    {
+      "file": "r3c3-elite-crown-arena.jpg",
+      "role": "Elite Crown Arena",
+      "row": 3,
+      "col": 3,
+      "bytes": 210906,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/bioluminescent-canopy/r3c3-elite-crown-arena.jpg"
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "biome": "Static Storm Dunes",
+  "version": "v1",
+  "date": "2026-12-29",
+  "grid": "3x3",
+  "palette": {
+    "ground": "#C99A5A",
+    "accent": "#D8F0FF"
+  },
+  "hazard": "roaming static storms (arcing storm cells)",
+  "files": [
+    {
+      "file": "r1c1-glass-shard-field.jpg",
+      "url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/static-storm-dunes/r1c1-glass-shard-field.jpg",
+      "size": [
+        1600,
+        1600
+      ],
+      "bytes": 378567
+    },
+    {
+      "file": "r1c2-landing.jpg",
+      "url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/static-storm-dunes/r1c2-landing.jpg",
+      "size": [
+        1600,
+        1600
+      ],
+      "bytes": 534868
+    },
+    {
+      "file": "r1c3-fulgurite-grove.jpg",
+      "url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/static-storm-dunes/r1c3-fulgurite-grove.jpg",
+      "size": [
+        1600,
+        1600
+      ],
+      "bytes": 524963
+    },
+    {
+      "file": "r2c1-dune-ridge-maze.jpg",
+      "url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/static-storm-dunes/r2c1-dune-ridge-maze.jpg",
+      "size": [
+        1600,
+        1600
+      ],
+      "bytes": 555240
+    },
+    {
+      "file": "r2c2-storm-crossroads.jpg",
+      "url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/static-storm-dunes/r2c2-storm-crossroads.jpg",
+      "size": [
+        1600,
+        1600
+      ],
+      "bytes": 548318
+    },
+    {
+      "file": "r2c3-buried-cache-nook.jpg",
+      "url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/static-storm-dunes/r2c3-buried-cache-nook.jpg",
+      "size": [
+        1600,
+        1600
+      ],
+      "bytes": 506171
+    },
+    {
+      "file": "r3c1-guardian-approach.jpg",
+      "url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/static-storm-dunes/r3c1-guardian-approach.jpg",
+      "size": [
+        1600,
+        1600
+      ],
+      "bytes": 717329
+    },
+    {
+      "file": "r3c2-storm-core.jpg",
+      "url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/static-storm-dunes/r3c2-storm-core.jpg",
+      "size": [
+        1600,
+        1600
+      ],
+      "bytes": 655606
+    },
+    {
+      "file": "r3c3-elite-storm-arena.jpg",
+      "url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/static-storm-dunes/r3c3-elite-storm-arena.jpg",
+      "size": [
+        1600,
+        1600
+      ],
+      "bytes": 521635
+    },
+    {
+      "file": "contact-sheet-3x3.jpg",
+      "url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/static-storm-dunes/contact-sheet-3x3.jpg",
+      "size": [
+        1536,
+        1536
+      ],
+      "bytes": 773429
+    }
+  ]
+}

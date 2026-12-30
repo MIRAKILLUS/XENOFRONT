@@ -1,0 +1,1302 @@
+{
+  "pack": "xenofront-map-slices-v2",
+  "date": "2026-12-29",
+  "biomes": [
+    {
+      "biome": "Outpost Scrap Flats",
+      "slug": "scrap-flats",
+      "tier": "contest",
+      "slices": 9,
+      "files": [
+        {
+          "file": "README.md",
+          "bytes": 2515,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/scrap-flats/README.md"
+        },
+        {
+          "file": "contact-sheet-3x3.jpg",
+          "bytes": 776927,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/scrap-flats/contact-sheet-3x3.jpg",
+          "dimensions": [
+            1936,
+            1096
+          ]
+        },
+        {
+          "file": "manifest.json",
+          "bytes": 3027,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/scrap-flats/manifest.json"
+        },
+        {
+          "file": "r1c1-salvage-field.jpg",
+          "bytes": 991055,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/scrap-flats/r1c1-salvage-field.jpg",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "file": "r1c2-landing.jpg",
+          "bytes": 844346,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/scrap-flats/r1c2-landing.jpg",
+          "dimensions": [
+            2048,
+            1152
+          ]
+        },
+        {
+          "file": "r1c3-drone-nest.jpg",
+          "bytes": 909170,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/scrap-flats/r1c3-drone-nest.jpg",
+          "dimensions": [
+            2048,
+            1152
+          ]
+        },
+        {
+          "file": "r2c1-wreck-canyon.jpg",
+          "bytes": 917569,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/scrap-flats/r2c1-wreck-canyon.jpg",
+          "dimensions": [
+            2048,
+            1152
+          ]
+        },
+        {
+          "file": "r2c2-spark-vent-flats.jpg",
+          "bytes": 933652,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/scrap-flats/r2c2-spark-vent-flats.jpg",
+          "dimensions": [
+            2048,
+            1152
+          ]
+        },
+        {
+          "file": "r2c3-chest-vault-nook.jpg",
+          "bytes": 886045,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/scrap-flats/r2c3-chest-vault-nook.jpg",
+          "dimensions": [
+            2048,
+            1152
+          ]
+        },
+        {
+          "file": "r3c1-guardian-approach.jpg",
+          "bytes": 1010991,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/scrap-flats/r3c1-guardian-approach.jpg",
+          "dimensions": [
+            2048,
+            1152
+          ]
+        },
+        {
+          "file": "r3c2-core.jpg",
+          "bytes": 981058,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/scrap-flats/r3c2-core.jpg",
+          "dimensions": [
+            2048,
+            1152
+          ]
+        },
+        {
+          "file": "r3c3-elite-arena.jpg",
+          "bytes": 948734,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/scrap-flats/r3c3-elite-arena.jpg",
+          "dimensions": [
+            2048,
+            1152
+          ]
+        }
+      ]
+    },
+    {
+      "biome": "Glow-Moss Barrens",
+      "slug": "glow-moss-barrens",
+      "tier": "contest",
+      "slices": 9,
+      "files": [
+        {
+          "file": "README.md",
+          "bytes": 2884,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/glow-moss-barrens/README.md"
+        },
+        {
+          "file": "contact-sheet-3x3.jpg",
+          "bytes": 2316609,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/glow-moss-barrens/contact-sheet-3x3.jpg",
+          "dimensions": [
+            2400,
+            2400
+          ]
+        },
+        {
+          "file": "manifest.json",
+          "bytes": 3026,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/glow-moss-barrens/manifest.json"
+        },
+        {
+          "file": "r1c1-moss-field.jpg",
+          "bytes": 738448,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/glow-moss-barrens/r1c1-moss-field.jpg",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "file": "r1c2-landing.jpg",
+          "bytes": 796183,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/glow-moss-barrens/r1c2-landing.jpg",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "file": "r1c3-glow-pools.jpg",
+          "bytes": 759584,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/glow-moss-barrens/r1c3-glow-pools.jpg",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "file": "r2c1-spore-drift.jpg",
+          "bytes": 828949,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/glow-moss-barrens/r2c1-spore-drift.jpg",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "file": "r2c2-stalk-forest-crossroads.jpg",
+          "bytes": 824425,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/glow-moss-barrens/r2c2-stalk-forest-crossroads.jpg",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "file": "r2c3-vault-nook.jpg",
+          "bytes": 761621,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/glow-moss-barrens/r2c3-vault-nook.jpg",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "file": "r3c1-guardian-approach.jpg",
+          "bytes": 727500,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/glow-moss-barrens/r3c1-guardian-approach.jpg",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "file": "r3c2-elder-core.jpg",
+          "bytes": 788121,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/glow-moss-barrens/r3c2-elder-core.jpg",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "file": "r3c3-elite-arena.jpg",
+          "bytes": 1114362,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/glow-moss-barrens/r3c3-elite-arena.jpg",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        }
+      ]
+    },
+    {
+      "biome": "Ashen Timberlands",
+      "slug": "ashen-timberlands",
+      "tier": "contest",
+      "slices": 9,
+      "files": [
+        {
+          "file": "README.md",
+          "bytes": 3576,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/ashen-timberlands/README.md"
+        },
+        {
+          "file": "contact-sheet-3x3.jpg",
+          "bytes": 1929934,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/ashen-timberlands/contact-sheet-3x3.jpg",
+          "dimensions": [
+            2880,
+            2880
+          ]
+        },
+        {
+          "file": "manifest.json",
+          "bytes": 2981,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/ashen-timberlands/manifest.json"
+        },
+        {
+          "file": "r1c1-ash-field.jpg",
+          "bytes": 217206,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/ashen-timberlands/r1c1-ash-field.jpg",
+          "dimensions": [
+            960,
+            960
+          ]
+        },
+        {
+          "file": "r1c2-landing.jpg",
+          "bytes": 202537,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/ashen-timberlands/r1c2-landing.jpg",
+          "dimensions": [
+            960,
+            960
+          ]
+        },
+        {
+          "file": "r1c3-burnt-grove.jpg",
+          "bytes": 221202,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/ashen-timberlands/r1c3-burnt-grove.jpg",
+          "dimensions": [
+            960,
+            960
+          ]
+        },
+        {
+          "file": "r2c1-thorn-wall-maze.jpg",
+          "bytes": 246972,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/ashen-timberlands/r2c1-thorn-wall-maze.jpg",
+          "dimensions": [
+            960,
+            960
+          ]
+        },
+        {
+          "file": "r2c2-ember-hollow.jpg",
+          "bytes": 230136,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/ashen-timberlands/r2c2-ember-hollow.jpg",
+          "dimensions": [
+            960,
+            960
+          ]
+        },
+        {
+          "file": "r2c3-vault-nook.jpg",
+          "bytes": 224174,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/ashen-timberlands/r2c3-vault-nook.jpg",
+          "dimensions": [
+            960,
+            960
+          ]
+        },
+        {
+          "file": "r3c1-guardian-approach.jpg",
+          "bytes": 233056,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/ashen-timberlands/r3c1-guardian-approach.jpg",
+          "dimensions": [
+            960,
+            960
+          ]
+        },
+        {
+          "file": "r3c2-core.jpg",
+          "bytes": 233116,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/ashen-timberlands/r3c2-core.jpg",
+          "dimensions": [
+            960,
+            960
+          ]
+        },
+        {
+          "file": "r3c3-elite-arena.jpg",
+          "bytes": 221663,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/ashen-timberlands/r3c3-elite-arena.jpg",
+          "dimensions": [
+            960,
+            960
+          ]
+        }
+      ]
+    },
+    {
+      "biome": "Sporewood Wetlands",
+      "slug": "sporewood-wetlands",
+      "tier": "contest",
+      "slices": 9,
+      "files": [
+        {
+          "file": "README.md",
+          "bytes": 3803,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sporewood-wetlands/README.md"
+        },
+        {
+          "file": "contact-sheet-3x3.jpg",
+          "bytes": 722266,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sporewood-wetlands/contact-sheet-3x3.jpg",
+          "dimensions": [
+            1536,
+            1536
+          ]
+        },
+        {
+          "file": "manifest.json",
+          "bytes": 3074,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sporewood-wetlands/manifest.json"
+        },
+        {
+          "file": "r1c1-shallow-channels.jpg",
+          "bytes": 270614,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sporewood-wetlands/r1c1-shallow-channels.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r1c2-landing.jpg",
+          "bytes": 269775,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sporewood-wetlands/r1c2-landing.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r1c3-spore-cap-grove.jpg",
+          "bytes": 266037,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sporewood-wetlands/r1c3-spore-cap-grove.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r2c1-curtain-forest.jpg",
+          "bytes": 275437,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sporewood-wetlands/r2c1-curtain-forest.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r2c2-acid-pool-crossroads.jpg",
+          "bytes": 303311,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sporewood-wetlands/r2c2-acid-pool-crossroads.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r2c3-sunken-cache-nook.jpg",
+          "bytes": 276436,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sporewood-wetlands/r2c3-sunken-cache-nook.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r3c1-matriarch-approach.jpg",
+          "bytes": 299307,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sporewood-wetlands/r3c1-matriarch-approach.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r3c2-hive-mound-core.jpg",
+          "bytes": 272318,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sporewood-wetlands/r3c2-hive-mound-core.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r3c3-elite-brood-arena.jpg",
+          "bytes": 278491,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sporewood-wetlands/r3c3-elite-brood-arena.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "biome": "Acidic Sludge Basins",
+      "slug": "acidic-sludge-basins",
+      "tier": "contest",
+      "slices": 9,
+      "files": [
+        {
+          "file": "README.md",
+          "bytes": 3390,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/acidic-sludge-basins/README.md"
+        },
+        {
+          "file": "contact-sheet-3x3.jpg",
+          "bytes": 968427,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/acidic-sludge-basins/contact-sheet-3x3.jpg",
+          "dimensions": [
+            1536,
+            1536
+          ]
+        },
+        {
+          "file": "manifest.json",
+          "bytes": 419,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/acidic-sludge-basins/manifest.json"
+        },
+        {
+          "file": "r1c1-crystal-field.jpg",
+          "bytes": 286129,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/acidic-sludge-basins/r1c1-crystal-field.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r1c2-landing.jpg",
+          "bytes": 297676,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/acidic-sludge-basins/r1c2-landing.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r1c3-pod-nursery.jpg",
+          "bytes": 318076,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/acidic-sludge-basins/r1c3-pod-nursery.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r2c1-basin-steps.jpg",
+          "bytes": 333435,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/acidic-sludge-basins/r2c1-basin-steps.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r2c2-sludge-crossroads.jpg",
+          "bytes": 336438,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/acidic-sludge-basins/r2c2-sludge-crossroads.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r2c3-skull-vault-nook.jpg",
+          "bytes": 311311,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/acidic-sludge-basins/r2c3-skull-vault-nook.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r3c1-guardian-approach.jpg",
+          "bytes": 309193,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/acidic-sludge-basins/r3c1-guardian-approach.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r3c2-ribcage-core.jpg",
+          "bytes": 340116,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/acidic-sludge-basins/r3c2-ribcage-core.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r3c3-elite-arena.jpg",
+          "bytes": 337928,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/acidic-sludge-basins/r3c3-elite-arena.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "biome": "Sunken Reactor Ruins",
+      "slug": "sunken-reactor-ruins",
+      "tier": "contest",
+      "slices": 9,
+      "files": [
+        {
+          "file": "README.md",
+          "bytes": 3808,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sunken-reactor-ruins/README.md"
+        },
+        {
+          "file": "contact-sheet-3x3.jpg",
+          "bytes": 699300,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sunken-reactor-ruins/contact-sheet-3x3.jpg",
+          "dimensions": [
+            1536,
+            1536
+          ]
+        },
+        {
+          "file": "manifest.json",
+          "bytes": 3171,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sunken-reactor-ruins/manifest.json"
+        },
+        {
+          "file": "r1c1-flooded-yard.jpg",
+          "bytes": 263790,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sunken-reactor-ruins/r1c1-flooded-yard.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r1c2-landing.jpg",
+          "bytes": 289406,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sunken-reactor-ruins/r1c2-landing.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r1c3-capacitor-field.jpg",
+          "bytes": 296827,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sunken-reactor-ruins/r1c3-capacitor-field.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r2c1-mech-husk-lanes.jpg",
+          "bytes": 343096,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sunken-reactor-ruins/r2c1-mech-husk-lanes.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r2c2-arc-crossroads.jpg",
+          "bytes": 334510,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sunken-reactor-ruins/r2c2-arc-crossroads.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r2c3-walkway-vault.jpg",
+          "bytes": 315408,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sunken-reactor-ruins/r2c3-walkway-vault.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r3c1-cooling-tower-approach.jpg",
+          "bytes": 352469,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sunken-reactor-ruins/r3c1-cooling-tower-approach.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r3c2-reactor-core.jpg",
+          "bytes": 352650,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sunken-reactor-ruins/r3c2-reactor-core.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r3c3-arc-lattice-arena.jpg",
+          "bytes": 323223,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sunken-reactor-ruins/r3c3-arc-lattice-arena.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "biome": "Bioluminescent Canopy",
+      "slug": "bioluminescent-canopy",
+      "tier": "silhouette-may-ship",
+      "slices": 9,
+      "files": [
+        {
+          "file": "README.md",
+          "bytes": 4598,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/bioluminescent-canopy/README.md"
+        },
+        {
+          "file": "contact-sheet-3x3.jpg",
+          "bytes": 619409,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/bioluminescent-canopy/contact-sheet-3x3.jpg",
+          "dimensions": [
+            1536,
+            1536
+          ]
+        },
+        {
+          "file": "manifest.json",
+          "bytes": 3320,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/bioluminescent-canopy/manifest.json"
+        },
+        {
+          "file": "r1c1-seedling-nursery.jpg",
+          "bytes": 187205,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/bioluminescent-canopy/r1c1-seedling-nursery.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r1c2-landing.jpg",
+          "bytes": 164497,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/bioluminescent-canopy/r1c2-landing.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r1c3-pollen-drift.jpg",
+          "bytes": 194008,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/bioluminescent-canopy/r1c3-pollen-drift.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r2c1-vine-bridge-maze.jpg",
+          "bytes": 184693,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/bioluminescent-canopy/r2c1-vine-bridge-maze.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r2c2-canopy-crossroads.jpg",
+          "bytes": 197082,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/bioluminescent-canopy/r2c2-canopy-crossroads.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r2c3-seed-pod-cache-nook.jpg",
+          "bytes": 186525,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/bioluminescent-canopy/r2c3-seed-pod-cache-nook.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r3c1-guardian-bough.jpg",
+          "bytes": 188142,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/bioluminescent-canopy/r3c1-guardian-bough.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r3c2-heartwood-core.jpg",
+          "bytes": 185315,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/bioluminescent-canopy/r3c2-heartwood-core.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r3c3-elite-crown-arena.jpg",
+          "bytes": 210906,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/bioluminescent-canopy/r3c3-elite-crown-arena.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "biome": "Resonance Crystal Chasm",
+      "slug": "resonance-crystal-chasm",
+      "tier": "silhouette-may-ship",
+      "slices": 9,
+      "files": [
+        {
+          "file": "README.md",
+          "bytes": 3754,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/resonance-crystal-chasm/README.md"
+        },
+        {
+          "file": "contact-sheet-3x3.jpg",
+          "bytes": 755900,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/resonance-crystal-chasm/contact-sheet-3x3.jpg",
+          "dimensions": [
+            1536,
+            1536
+          ]
+        },
+        {
+          "file": "manifest.json",
+          "bytes": 663,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/resonance-crystal-chasm/manifest.json"
+        },
+        {
+          "file": "r1c1-crystal-shard-field.jpg",
+          "bytes": 170782,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/resonance-crystal-chasm/r1c1-crystal-shard-field.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r1c2-landing.jpg",
+          "bytes": 145297,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/resonance-crystal-chasm/r1c2-landing.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r1c3-resonance-grove.jpg",
+          "bytes": 226619,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/resonance-crystal-chasm/r1c3-resonance-grove.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r2c1-chasm-bridge-maze.jpg",
+          "bytes": 258099,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/resonance-crystal-chasm/r2c1-chasm-bridge-maze.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r2c2-resonance-crossroads.jpg",
+          "bytes": 270482,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/resonance-crystal-chasm/r2c2-resonance-crossroads.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r2c3-crystal-vault-nook.jpg",
+          "bytes": 244839,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/resonance-crystal-chasm/r2c3-crystal-vault-nook.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r3c1-leviathan-approach.jpg",
+          "bytes": 251179,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/resonance-crystal-chasm/r3c1-leviathan-approach.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r3c2-core.jpg",
+          "bytes": 281213,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/resonance-crystal-chasm/r3c2-core.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r3c3-elite-arena.jpg",
+          "bytes": 260602,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/resonance-crystal-chasm/r3c3-elite-arena.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "biome": "Static Storm Dunes",
+      "slug": "static-storm-dunes",
+      "tier": "silhouette-may-ship",
+      "slices": 9,
+      "files": [
+        {
+          "file": "README.md",
+          "bytes": 3734,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/static-storm-dunes/README.md"
+        },
+        {
+          "file": "contact-sheet-3x3.jpg",
+          "bytes": 773429,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/static-storm-dunes/contact-sheet-3x3.jpg",
+          "dimensions": [
+            1536,
+            1536
+          ]
+        },
+        {
+          "file": "manifest.json",
+          "bytes": 2925,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/static-storm-dunes/manifest.json"
+        },
+        {
+          "file": "r1c1-glass-shard-field.jpg",
+          "bytes": 378567,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/static-storm-dunes/r1c1-glass-shard-field.jpg",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "file": "r1c2-landing.jpg",
+          "bytes": 534868,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/static-storm-dunes/r1c2-landing.jpg",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "file": "r1c3-fulgurite-grove.jpg",
+          "bytes": 524963,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/static-storm-dunes/r1c3-fulgurite-grove.jpg",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "file": "r2c1-dune-ridge-maze.jpg",
+          "bytes": 555240,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/static-storm-dunes/r2c1-dune-ridge-maze.jpg",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "file": "r2c2-storm-crossroads.jpg",
+          "bytes": 548318,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/static-storm-dunes/r2c2-storm-crossroads.jpg",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "file": "r2c3-buried-cache-nook.jpg",
+          "bytes": 506171,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/static-storm-dunes/r2c3-buried-cache-nook.jpg",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "file": "r3c1-guardian-approach.jpg",
+          "bytes": 717329,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/static-storm-dunes/r3c1-guardian-approach.jpg",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "file": "r3c2-storm-core.jpg",
+          "bytes": 655606,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/static-storm-dunes/r3c2-storm-core.jpg",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "file": "r3c3-elite-storm-arena.jpg",
+          "bytes": 521635,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/static-storm-dunes/r3c3-elite-storm-arena.jpg",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        }
+      ]
+    },
+    {
+      "biome": "Cryo-Spore Tundra",
+      "slug": "cryo-spore-tundra",
+      "tier": "silhouette-may-ship",
+      "slices": 9,
+      "files": [
+        {
+          "file": "README.md",
+          "bytes": 3279,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/cryo-spore-tundra/README.md"
+        },
+        {
+          "file": "contact-sheet-3x3.jpg",
+          "bytes": 633278,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/cryo-spore-tundra/contact-sheet-3x3.jpg",
+          "dimensions": [
+            1536,
+            1536
+          ]
+        },
+        {
+          "file": "manifest.json",
+          "bytes": 2446,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/cryo-spore-tundra/manifest.json"
+        },
+        {
+          "file": "r1c1-frozen-cap-field.jpg",
+          "bytes": 158159,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/cryo-spore-tundra/r1c1-frozen-cap-field.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r1c2-landing.jpg",
+          "bytes": 142905,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/cryo-spore-tundra/r1c2-landing.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r1c3-ice-shard-field.jpg",
+          "bytes": 173974,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/cryo-spore-tundra/r1c3-ice-shard-field.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r2c1-shard-canyon-maze.jpg",
+          "bytes": 252296,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/cryo-spore-tundra/r2c1-shard-canyon-maze.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r2c2-brittle-ice-crossroads.jpg",
+          "bytes": 236023,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/cryo-spore-tundra/r2c2-brittle-ice-crossroads.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r2c3-frozen-cache-nook.jpg",
+          "bytes": 215104,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/cryo-spore-tundra/r2c3-frozen-cache-nook.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r3c1-guardian-approach.jpg",
+          "bytes": 257907,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/cryo-spore-tundra/r3c1-guardian-approach.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r3c2-core.jpg",
+          "bytes": 251262,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/cryo-spore-tundra/r3c2-core.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        },
+        {
+          "file": "r3c3-elite-arena.jpg",
+          "bytes": 228120,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/cryo-spore-tundra/r3c3-elite-arena.jpg",
+          "dimensions": [
+            1024,
+            1024
+          ]
+        }
+      ]
+    },
+    {
+      "biome": "Obsidian Rift Wastes",
+      "slug": "obsidian-rift-wastes",
+      "tier": "silhouette-may-ship",
+      "slices": 9,
+      "files": [
+        {
+          "file": "README.md",
+          "bytes": 3599,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/obsidian-rift-wastes/README.md"
+        },
+        {
+          "file": "contact-sheet-3x3.jpg",
+          "bytes": 969612,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/obsidian-rift-wastes/contact-sheet-3x3.jpg",
+          "dimensions": [
+            1928,
+            1928
+          ]
+        },
+        {
+          "file": "manifest.json",
+          "bytes": 3168,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/obsidian-rift-wastes/manifest.json"
+        },
+        {
+          "file": "r1c1-glass-shard-field.jpg",
+          "bytes": 450906,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/obsidian-rift-wastes/r1c1-glass-shard-field.jpg",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "file": "r1c2-landing.jpg",
+          "bytes": 496621,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/obsidian-rift-wastes/r1c2-landing.jpg",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "file": "r1c3-rift-overlook.jpg",
+          "bytes": 571156,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/obsidian-rift-wastes/r1c3-rift-overlook.jpg",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "file": "r2c1-shard-maze-canyon.jpg",
+          "bytes": 639576,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/obsidian-rift-wastes/r2c1-shard-maze-canyon.jpg",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "file": "r2c2-magma-crossroads.jpg",
+          "bytes": 681610,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/obsidian-rift-wastes/r2c2-magma-crossroads.jpg",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "file": "r2c3-obsidian-vault-nook.jpg",
+          "bytes": 587013,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/obsidian-rift-wastes/r2c3-obsidian-vault-nook.jpg",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "file": "r3c1-guardian-approach.jpg",
+          "bytes": 647016,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/obsidian-rift-wastes/r3c1-guardian-approach.jpg",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "file": "r3c2-rift-core.jpg",
+          "bytes": 664800,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/obsidian-rift-wastes/r3c2-rift-core.jpg",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "file": "r3c3-elite-arena.jpg",
+          "bytes": 646630,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/obsidian-rift-wastes/r3c3-elite-arena.jpg",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        }
+      ]
+    },
+    {
+      "biome": "Abyssal Hive Rim",
+      "slug": "abyssal-hive-rim",
+      "tier": "silhouette-may-ship",
+      "slices": 9,
+      "files": [
+        {
+          "file": "README.md",
+          "bytes": 3195,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/abyssal-hive-rim/README.md"
+        },
+        {
+          "file": "contact-sheet-3x3.jpg",
+          "bytes": 1630314,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/abyssal-hive-rim/contact-sheet-3x3.jpg",
+          "dimensions": [
+            2400,
+            2400
+          ]
+        },
+        {
+          "file": "manifest.json",
+          "bytes": 3082,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/abyssal-hive-rim/manifest.json"
+        },
+        {
+          "file": "r1c1-egg-field.jpg",
+          "bytes": 545135,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/abyssal-hive-rim/r1c1-egg-field.jpg",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "file": "r1c2-landing.jpg",
+          "bytes": 565802,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/abyssal-hive-rim/r1c2-landing.jpg",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "file": "r1c3-membrane-bridgehead.jpg",
+          "bytes": 680759,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/abyssal-hive-rim/r1c3-membrane-bridgehead.jpg",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "file": "r2c1-chitin-gallery-maze.jpg",
+          "bytes": 666130,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/abyssal-hive-rim/r2c1-chitin-gallery-maze.jpg",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "file": "r2c2-acid-tide-crossroads.jpg",
+          "bytes": 808489,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/abyssal-hive-rim/r2c2-acid-tide-crossroads.jpg",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "file": "r2c3-digestive-vault-nook.jpg",
+          "bytes": 739105,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/abyssal-hive-rim/r2c3-digestive-vault-nook.jpg",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "file": "r3c1-guardian-approach.jpg",
+          "bytes": 724150,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/abyssal-hive-rim/r3c1-guardian-approach.jpg",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "file": "r3c2-final-core.jpg",
+          "bytes": 772290,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/abyssal-hive-rim/r3c2-final-core.jpg",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        },
+        {
+          "file": "r3c3-elite-brood-arena.jpg",
+          "bytes": 785105,
+          "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/abyssal-hive-rim/r3c3-elite-brood-arena.jpg",
+          "dimensions": [
+            1600,
+            1600
+          ]
+        }
+      ]
+    }
+  ]
+}

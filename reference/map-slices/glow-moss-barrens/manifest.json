@@ -1,0 +1,102 @@
+{
+  "biome": "Glow-Moss Barrens",
+  "slug": "glow-moss-barrens",
+  "tier": "contest",
+  "files": [
+    {
+      "file": "README.md",
+      "bytes": 2884,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/glow-moss-barrens/README.md"
+    },
+    {
+      "file": "contact-sheet-3x3.jpg",
+      "bytes": 2316609,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/glow-moss-barrens/contact-sheet-3x3.jpg",
+      "dimensions": [
+        2400,
+        2400
+      ]
+    },
+    {
+      "file": "r1c1-moss-field.jpg",
+      "bytes": 738448,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/glow-moss-barrens/r1c1-moss-field.jpg",
+      "dimensions": [
+        1600,
+        1600
+      ]
+    },
+    {
+      "file": "r1c2-landing.jpg",
+      "bytes": 796183,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/glow-moss-barrens/r1c2-landing.jpg",
+      "dimensions": [
+        1600,
+        1600
+      ]
+    },
+    {
+      "file": "r1c3-glow-pools.jpg",
+      "bytes": 759584,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/glow-moss-barrens/r1c3-glow-pools.jpg",
+      "dimensions": [
+        1600,
+        1600
+      ]
+    },
+    {
+      "file": "r2c1-spore-drift.jpg",
+      "bytes": 828949,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/glow-moss-barrens/r2c1-spore-drift.jpg",
+      "dimensions": [
+        1600,
+        1600
+      ]
+    },
+    {
+      "file": "r2c2-stalk-forest-crossroads.jpg",
+      "bytes": 824425,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/glow-moss-barrens/r2c2-stalk-forest-crossroads.jpg",
+      "dimensions": [
+        1600,
+        1600
+      ]
+    },
+    {
+      "file": "r2c3-vault-nook.jpg",
+      "bytes": 761621,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/glow-moss-barrens/r2c3-vault-nook.jpg",
+      "dimensions": [
+        1600,
+        1600
+      ]
+    },
+    {
+      "file": "r3c1-guardian-approach.jpg",
+      "bytes": 727500,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/glow-moss-barrens/r3c1-guardian-approach.jpg",
+      "dimensions": [
+        1600,
+        1600
+      ]
+    },
+    {
+      "file": "r3c2-elder-core.jpg",
+      "bytes": 788121,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/glow-moss-barrens/r3c2-elder-core.jpg",
+      "dimensions": [
+        1600,
+        1600
+      ]
+    },
+    {
+      "file": "r3c3-elite-arena.jpg",
+      "bytes": 1114362,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/glow-moss-barrens/r3c3-elite-arena.jpg",
+      "dimensions": [
+        1600,
+        1600
+      ]
+    }
+  ]
+}

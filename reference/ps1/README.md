@@ -1,0 +1,12 @@
+# XENOFRONT PS1 References v3 — True Low-Poly, Distinct Angles
+
+Reforged per designer verdict: prior sheets too detailed/painted; claws/daggers repeated same angle. Method: ONE view per generation, verified distinct (side=true profile, back=true rear), composited labeled sheets. Style standard: true PS1 render — chunky triangles, flat shading, vertex snap, affine warp, dither, low-res nearest textures, bold silhouette. NOT digital painting with painted facets.
+
+Contents: weapons 8 + off-hands 5 (front/side/back/3-4, red grip dot), gear sets 15 T3 (front/side/back), modular ears 18 / eyes 30 / tails 25 (defaults top-left), poses 8 (idle/LMB/RMB x isometric/side). Individual views in each category _views/.
+
+Raw pattern after push: https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/ps1/<category>/<file>
+Push: unzip xenofront-ps1-references-v3.zip into ~/XENOFRONT/reference/ps1/ then git add reference/ps1 && git commit -m "ps1 references v3" && git push. Verify one raw URL 200.
+
+Playground pull: rebuild meshes from these sheets matching ALL views; red dot=grip anchor in palm; guns two-hand flat-side-to-body; shield upright; staff in palm; daggers angled; ears free/no helmets; ankle rings/talons free/no boots; one solid body; motif laws (Executioner straight frames, Hivewright mechanical hex drones, vials Venomcourt only, coils!=cylinders, Bloodmoon no halo T3, Siegebreaker no shield, Aegisforge no battlements, Scrapcourt no staff); modular defaults top-left; eyes domed/seated flush, star pupil raised geometry not paint, no floating eyes. Acceptance: screenshots vs sheets creation+isometric, grip proof 8 weapons, F3 missing=0 fallback=0.
+
+Drift disclosure (honest): generator softens toward cleaner stylized low-poly — PS1 fidelity moderate, vertex-wobble/dither subtle, some smooth shading; call PS1-styled not hardware-true. Weapons: claws navy vs silver, cyan seams added, stockier long weapons, carbine orange enlarged; twin-fangs side initially failed, regenerated edge-on. Sets: motif laws all pass; Aegisforge side shield face-on; Scrapcourt spikier; Stormcell side shield oversized. Modular counts exact 18/30/25; eyes rows1-3 PIL PS1-converted from anchor after service overload (exact pupils, smoother facets). Poses 48/48; first 4 claws light bg vs dark rest; twin-fang blades scythe-like, spear blade oversized, scattergun LMB muzzle flash. Text laws override quirks.

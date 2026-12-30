@@ -1,0 +1,114 @@
+{
+  "biome": "Outpost Scrap Flats",
+  "grid": "3x3",
+  "slices": [
+    {
+      "file": "r1c1-salvage-field.jpg",
+      "role": "Salvage Field",
+      "row": 1,
+      "col": 1,
+      "bytes": 991055,
+      "dimensions": [
+        1600,
+        1600
+      ],
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/scrap-flats/r1c1-salvage-field.jpg"
+    },
+    {
+      "file": "r1c2-landing.jpg",
+      "role": "Landing",
+      "row": 1,
+      "col": 2,
+      "bytes": 844346,
+      "dimensions": [
+        2048,
+        1152
+      ],
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/scrap-flats/r1c2-landing.jpg"
+    },
+    {
+      "file": "r1c3-drone-nest.jpg",
+      "role": "Drone Nest",
+      "row": 1,
+      "col": 3,
+      "bytes": 909170,
+      "dimensions": [
+        2048,
+        1152
+      ],
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/scrap-flats/r1c3-drone-nest.jpg"
+    },
+    {
+      "file": "r2c1-wreck-canyon.jpg",
+      "role": "Wreck Canyon",
+      "row": 2,
+      "col": 1,
+      "bytes": 917569,
+      "dimensions": [
+        2048,
+        1152
+      ],
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/scrap-flats/r2c1-wreck-canyon.jpg"
+    },
+    {
+      "file": "r2c2-spark-vent-flats.jpg",
+      "role": "Spark-Vent Flats",
+      "row": 2,
+      "col": 2,
+      "bytes": 933652,
+      "dimensions": [
+        2048,
+        1152
+      ],
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/scrap-flats/r2c2-spark-vent-flats.jpg"
+    },
+    {
+      "file": "r2c3-chest-vault-nook.jpg",
+      "role": "Chest Vault Nook",
+      "row": 2,
+      "col": 3,
+      "bytes": 886045,
+      "dimensions": [
+        2048,
+        1152
+      ],
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/scrap-flats/r2c3-chest-vault-nook.jpg"
+    },
+    {
+      "file": "r3c1-guardian-approach.jpg",
+      "role": "Guardian Approach",
+      "row": 3,
+      "col": 1,
+      "bytes": 1010991,
+      "dimensions": [
+        2048,
+        1152
+      ],
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/scrap-flats/r3c1-guardian-approach.jpg"
+    },
+    {
+      "file": "r3c2-core.jpg",
+      "role": "Core",
+      "row": 3,
+      "col": 2,
+      "bytes": 981058,
+      "dimensions": [
+        2048,
+        1152
+      ],
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/scrap-flats/r3c2-core.jpg"
+    },
+    {
+      "file": "r3c3-elite-arena.jpg",
+      "role": "Elite Arena",
+      "row": 3,
+      "col": 3,
+      "bytes": 948734,
+      "dimensions": [
+        2048,
+        1152
+      ],
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/scrap-flats/r3c3-elite-arena.jpg"
+    }
+  ]
+}

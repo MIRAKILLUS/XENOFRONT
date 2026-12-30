@@ -1,0 +1,62 @@
+{
+  "biome": "Cryo-Spore Tundra",
+  "grid": "3x3",
+  "palette": {
+    "ice_pale": "#B8D8E8",
+    "spore_pink": "#E88AB8"
+  },
+  "hazard": "brittle ice sheets (crack -> slow water)",
+  "style": "true PS1 low-poly chunky flat dithered low-res",
+  "files": [
+    {
+      "file": "r1c1-frozen-cap-field.jpg",
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/cryo-spore-tundra/r1c1-frozen-cap-field.jpg",
+      "bytes": 158159
+    },
+    {
+      "file": "r1c2-landing.jpg",
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/cryo-spore-tundra/r1c2-landing.jpg",
+      "bytes": 142905
+    },
+    {
+      "file": "r1c3-ice-shard-field.jpg",
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/cryo-spore-tundra/r1c3-ice-shard-field.jpg",
+      "bytes": 173974
+    },
+    {
+      "file": "r2c1-shard-canyon-maze.jpg",
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/cryo-spore-tundra/r2c1-shard-canyon-maze.jpg",
+      "bytes": 252296
+    },
+    {
+      "file": "r2c2-brittle-ice-crossroads.jpg",
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/cryo-spore-tundra/r2c2-brittle-ice-crossroads.jpg",
+      "bytes": 236023
+    },
+    {
+      "file": "r2c3-frozen-cache-nook.jpg",
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/cryo-spore-tundra/r2c3-frozen-cache-nook.jpg",
+      "bytes": 215104
+    },
+    {
+      "file": "r3c1-guardian-approach.jpg",
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/cryo-spore-tundra/r3c1-guardian-approach.jpg",
+      "bytes": 257907
+    },
+    {
+      "file": "r3c2-core.jpg",
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/cryo-spore-tundra/r3c2-core.jpg",
+      "bytes": 251262
+    },
+    {
+      "file": "r3c3-elite-arena.jpg",
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/cryo-spore-tundra/r3c3-elite-arena.jpg",
+      "bytes": 228120
+    },
+    {
+      "file": "contact-sheet-3x3.jpg",
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/cryo-spore-tundra/contact-sheet-3x3.jpg",
+      "bytes": 633278
+    }
+  ]
+}

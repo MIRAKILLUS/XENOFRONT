@@ -1,0 +1,57 @@
+{
+  "pack": "xenofront-biome-references-v1",
+  "date": "2026-12-29",
+  "repo_dir": "reference/biomes",
+  "raw_pattern": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/biomes/<file>",
+  "spec": "BIOME-ENVIRONMENT-REWORK.md",
+  "plates": [
+    {
+      "file": "01-outpost-scrap-flats.jpg",
+      "biome": "Outpost Scrap Flats",
+      "bytes": 671255,
+      "width": 2048,
+      "height": 1152,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/biomes/01-outpost-scrap-flats.jpg"
+    },
+    {
+      "file": "02-glow-moss-barrens.jpg",
+      "biome": "Glow-Moss Barrens",
+      "bytes": 539569,
+      "width": 2048,
+      "height": 1152,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/biomes/02-glow-moss-barrens.jpg"
+    },
+    {
+      "file": "03-ashen-timberlands.jpg",
+      "biome": "Ashen Timberlands",
+      "bytes": 626887,
+      "width": 2048,
+      "height": 1152,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/biomes/03-ashen-timberlands.jpg"
+    },
+    {
+      "file": "04-sporewood-wetlands.jpg",
+      "biome": "Sporewood Wetlands",
+      "bytes": 661971,
+      "width": 2048,
+      "height": 1152,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/biomes/04-sporewood-wetlands.jpg"
+    },
+    {
+      "file": "05-acidic-sludge-basins.jpg",
+      "biome": "Acidic Sludge Basins",
+      "bytes": 722300,
+      "width": 2048,
+      "height": 1152,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/biomes/05-acidic-sludge-basins.jpg"
+    },
+    {
+      "file": "06-sunken-reactor-ruins.jpg",
+      "biome": "Sunken Reactor Ruins",
+      "bytes": 506525,
+      "width": 2048,
+      "height": 1152,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/biomes/06-sunken-reactor-ruins.jpg"
+    }
+  ]
+}

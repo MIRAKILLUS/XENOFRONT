@@ -1,0 +1,114 @@
+{
+  "biome": "Obsidian Rift Wastes",
+  "grid": "3x3",
+  "slices": [
+    {
+      "file": "r1c1-glass-shard-field.jpg",
+      "role": "Glass Shard Field",
+      "row": 1,
+      "col": 1,
+      "bytes": 450906,
+      "dimensions": [
+        1600,
+        1600
+      ],
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/obsidian-rift-wastes/r1c1-glass-shard-field.jpg"
+    },
+    {
+      "file": "r1c2-landing.jpg",
+      "role": "Landing",
+      "row": 1,
+      "col": 2,
+      "bytes": 496621,
+      "dimensions": [
+        1600,
+        1600
+      ],
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/obsidian-rift-wastes/r1c2-landing.jpg"
+    },
+    {
+      "file": "r1c3-rift-overlook.jpg",
+      "role": "Rift Overlook",
+      "row": 1,
+      "col": 3,
+      "bytes": 571156,
+      "dimensions": [
+        1600,
+        1600
+      ],
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/obsidian-rift-wastes/r1c3-rift-overlook.jpg"
+    },
+    {
+      "file": "r2c1-shard-maze-canyon.jpg",
+      "role": "Shard Maze Canyon",
+      "row": 2,
+      "col": 1,
+      "bytes": 639576,
+      "dimensions": [
+        1600,
+        1600
+      ],
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/obsidian-rift-wastes/r2c1-shard-maze-canyon.jpg"
+    },
+    {
+      "file": "r2c2-magma-crossroads.jpg",
+      "role": "Magma Crossroads",
+      "row": 2,
+      "col": 2,
+      "bytes": 681610,
+      "dimensions": [
+        1600,
+        1600
+      ],
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/obsidian-rift-wastes/r2c2-magma-crossroads.jpg"
+    },
+    {
+      "file": "r2c3-obsidian-vault-nook.jpg",
+      "role": "Obsidian Vault Nook",
+      "row": 2,
+      "col": 3,
+      "bytes": 587013,
+      "dimensions": [
+        1600,
+        1600
+      ],
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/obsidian-rift-wastes/r2c3-obsidian-vault-nook.jpg"
+    },
+    {
+      "file": "r3c1-guardian-approach.jpg",
+      "role": "Guardian Approach",
+      "row": 3,
+      "col": 1,
+      "bytes": 647016,
+      "dimensions": [
+        1600,
+        1600
+      ],
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/obsidian-rift-wastes/r3c1-guardian-approach.jpg"
+    },
+    {
+      "file": "r3c2-rift-core.jpg",
+      "role": "Rift Core",
+      "row": 3,
+      "col": 2,
+      "bytes": 664800,
+      "dimensions": [
+        1600,
+        1600
+      ],
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/obsidian-rift-wastes/r3c2-rift-core.jpg"
+    },
+    {
+      "file": "r3c3-elite-arena.jpg",
+      "role": "Elite Arena",
+      "row": 3,
+      "col": 3,
+      "bytes": 646630,
+      "dimensions": [
+        1600,
+        1600
+      ],
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/obsidian-rift-wastes/r3c3-elite-arena.jpg"
+    }
+  ]
+}

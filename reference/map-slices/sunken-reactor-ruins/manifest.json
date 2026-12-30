@@ -1,0 +1,114 @@
+{
+  "biome": "Sunken Reactor Ruins",
+  "grid": "3x3",
+  "slices": [
+    {
+      "file": "r1c1-flooded-yard.jpg",
+      "role": "Flooded Yard",
+      "row": 1,
+      "col": 1,
+      "bytes": 263790,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sunken-reactor-ruins/r1c1-flooded-yard.jpg"
+    },
+    {
+      "file": "r1c2-landing.jpg",
+      "role": "Landing",
+      "row": 1,
+      "col": 2,
+      "bytes": 289406,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sunken-reactor-ruins/r1c2-landing.jpg"
+    },
+    {
+      "file": "r1c3-capacitor-field.jpg",
+      "role": "Capacitor Field",
+      "row": 1,
+      "col": 3,
+      "bytes": 296827,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sunken-reactor-ruins/r1c3-capacitor-field.jpg"
+    },
+    {
+      "file": "r2c1-mech-husk-lanes.jpg",
+      "role": "Mech Husk Lanes",
+      "row": 2,
+      "col": 1,
+      "bytes": 343096,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sunken-reactor-ruins/r2c1-mech-husk-lanes.jpg"
+    },
+    {
+      "file": "r2c2-arc-crossroads.jpg",
+      "role": "Arc Crossroads",
+      "row": 2,
+      "col": 2,
+      "bytes": 334510,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sunken-reactor-ruins/r2c2-arc-crossroads.jpg"
+    },
+    {
+      "file": "r2c3-walkway-vault.jpg",
+      "role": "Walkway Vault",
+      "row": 2,
+      "col": 3,
+      "bytes": 315408,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sunken-reactor-ruins/r2c3-walkway-vault.jpg"
+    },
+    {
+      "file": "r3c1-cooling-tower-approach.jpg",
+      "role": "Cooling Tower Approach",
+      "row": 3,
+      "col": 1,
+      "bytes": 352469,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sunken-reactor-ruins/r3c1-cooling-tower-approach.jpg"
+    },
+    {
+      "file": "r3c2-reactor-core.jpg",
+      "role": "Reactor Core",
+      "row": 3,
+      "col": 2,
+      "bytes": 352650,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sunken-reactor-ruins/r3c2-reactor-core.jpg"
+    },
+    {
+      "file": "r3c3-arc-lattice-arena.jpg",
+      "role": "Arc Lattice Arena",
+      "row": 3,
+      "col": 3,
+      "bytes": 323223,
+      "dimensions": [
+        1024,
+        1024
+      ],
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/sunken-reactor-ruins/r3c3-arc-lattice-arena.jpg"
+    }
+  ]
+}

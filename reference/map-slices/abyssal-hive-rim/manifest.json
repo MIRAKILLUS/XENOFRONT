@@ -1,0 +1,102 @@
+{
+  "biome": "Abyssal Hive Rim",
+  "slug": "abyssal-hive-rim",
+  "tier": "silhouette-may-ship",
+  "files": [
+    {
+      "file": "README.md",
+      "bytes": 3195,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/abyssal-hive-rim/README.md"
+    },
+    {
+      "file": "contact-sheet-3x3.jpg",
+      "bytes": 1630314,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/abyssal-hive-rim/contact-sheet-3x3.jpg",
+      "dimensions": [
+        2400,
+        2400
+      ]
+    },
+    {
+      "file": "r1c1-egg-field.jpg",
+      "bytes": 545135,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/abyssal-hive-rim/r1c1-egg-field.jpg",
+      "dimensions": [
+        1600,
+        1600
+      ]
+    },
+    {
+      "file": "r1c2-landing.jpg",
+      "bytes": 565802,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/abyssal-hive-rim/r1c2-landing.jpg",
+      "dimensions": [
+        1600,
+        1600
+      ]
+    },
+    {
+      "file": "r1c3-membrane-bridgehead.jpg",
+      "bytes": 680759,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/abyssal-hive-rim/r1c3-membrane-bridgehead.jpg",
+      "dimensions": [
+        1600,
+        1600
+      ]
+    },
+    {
+      "file": "r2c1-chitin-gallery-maze.jpg",
+      "bytes": 666130,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/abyssal-hive-rim/r2c1-chitin-gallery-maze.jpg",
+      "dimensions": [
+        1600,
+        1600
+      ]
+    },
+    {
+      "file": "r2c2-acid-tide-crossroads.jpg",
+      "bytes": 808489,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/abyssal-hive-rim/r2c2-acid-tide-crossroads.jpg",
+      "dimensions": [
+        1600,
+        1600
+      ]
+    },
+    {
+      "file": "r2c3-digestive-vault-nook.jpg",
+      "bytes": 739105,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/abyssal-hive-rim/r2c3-digestive-vault-nook.jpg",
+      "dimensions": [
+        1600,
+        1600
+      ]
+    },
+    {
+      "file": "r3c1-guardian-approach.jpg",
+      "bytes": 724150,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/abyssal-hive-rim/r3c1-guardian-approach.jpg",
+      "dimensions": [
+        1600,
+        1600
+      ]
+    },
+    {
+      "file": "r3c2-final-core.jpg",
+      "bytes": 772290,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/abyssal-hive-rim/r3c2-final-core.jpg",
+      "dimensions": [
+        1600,
+        1600
+      ]
+    },
+    {
+      "file": "r3c3-elite-brood-arena.jpg",
+      "bytes": 785105,
+      "raw_url": "https://raw.githubusercontent.com/MIRAKILLUS/XENOFRONT/main/reference/map-slices/abyssal-hive-rim/r3c3-elite-brood-arena.jpg",
+      "dimensions": [
+        1600,
+        1600
+      ]
+    }
+  ]
+}
